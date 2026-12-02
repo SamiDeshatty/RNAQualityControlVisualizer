@@ -49,6 +49,14 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
+# Generated output files
+*.nb.html
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
 # compiled code 
 src/*.o
 src/*.so
